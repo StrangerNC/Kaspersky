@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApi", "WebApi\WebApi.csproj", "{C27BEA64-8631-4951-A63D-091C8C116978}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Client", "Client\Client.csproj", "{6C4F7261-76F0-42D9-A12D-8AF8A7B73766}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C27BEA64-8631-4951-A63D-091C8C116978}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C27BEA64-8631-4951-A63D-091C8C116978}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C27BEA64-8631-4951-A63D-091C8C116978}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C27BEA64-8631-4951-A63D-091C8C116978}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6C4F7261-76F0-42D9-A12D-8AF8A7B73766}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C4F7261-76F0-42D9-A12D-8AF8A7B73766}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C4F7261-76F0-42D9-A12D-8AF8A7B73766}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C4F7261-76F0-42D9-A12D-8AF8A7B73766}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
